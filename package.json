@@ -1,0 +1,16 @@
+{
+  "name": "feedback-demo",
+  "version": "1.0.0",
+  "description": "Simple feedback generation demo using Claude",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "canvas-confetti": "^1.9.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2"
+  }
+}
